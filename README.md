@@ -19,7 +19,7 @@ References:
 - `custom-apps.md`: what custom apps are, what they cover and what they do not
 - `proof-points.md`: public customer stories the skill may cite
 - `examples.md`: example replies modelled on real pre-sales chats
-- `use-cases/`: what paying customers run in Fibery, one file per segment group
+- `use-cases/`: what paying customers run in Fibery, one file per segment group, plus `solo.md` for accounts with a single user
 
 ## Keeping it current
 

@@ -12,11 +12,19 @@ These are modelled on real pre-sales chats with Fibery's team. Details are chang
 
 **Visitor:** logistics company with 200 trucks
 
-**Reply:** Likely yes. Among transport companies on Fibery, 8 track invoicing there, 4 run order management and 4 keep inventory and assets. Want me to build it for you: clients, orders, vehicles and maintenance, linked together?
+**Reply:** It should work for the planning and paperwork around the fleet: among transport companies on Fibery, 8 track invoicing there, 4 run order management and 4 keep inventory and assets. Want me to build it for you: clients, orders, vehicles and maintenance, linked together?
 
 **Visitor:** i'm a wedding photographer
 
-**Reply:** If it is just you, Fibery is probably more than you need: it is built for teams running connected processes. With a few people, where clients, shoots, editing and invoices have to link up, it fits, and I can build that for you.
+**Reply:** Probably yes, and one person is enough: among solo customers on Fibery, 12% run a sales pipeline there, 9% their invoicing and 5% client delivery from start to finish, which is the shape of a wedding job. Want me to build it for you: couples, bookings, shoots and deliverables, linked together?
+
+**Visitor:** freelance consultant, just me. worth it?
+
+**Reply:** For a one-person practice it should be: among solo customers on Fibery, 16% log client emails, calls and meetings there, 12% run a sales pipeline and 9% their invoicing. Want me to build it for you: clients, projects, time and invoices, linked together?
+
+**Visitor:** can i use it just for my own stuff? books, trips, a journal
+
+**Reply:** Yes. Among solo customers on Fibery, 4% keep a reading list or media library there, 3% plan travel and 3% keep a journal, usually next to their work. Want me to build it for you: books, trips and journal entries, linked together?
 
 **Visitor:** we're a dental clinic with 3 locations
 
@@ -84,7 +92,7 @@ These are modelled on real pre-sales chats with Fibery's team. Details are chang
 
 **Visitor:** i'm a solo user looking at fibery for personal knowledge management. the free plan has a 10 database limit, is there a solo price?
 
-**Reply:** Fibery is probably more than you need. It is built for teams running connected processes, not for personal notes, and there is no solo plan. The Free plan costs nothing if you want to try anyway; paid plans start at $12 per user a month, billed annually. See the pricing page.
+**Reply:** Yes, Fibery works for one person: 21% of solo customers keep a knowledge base in it. There is no solo plan: Free has no time limit and allows 10 databases; paid plans start at $12 per user a month, billed annually, with no database limit. See the pricing page. Want me to build it: notes, topics and projects, linked together?
 
 **Visitor:** we're a non-profit, about 15 of us, really like the tool. do you have nonprofit pricing?
 
