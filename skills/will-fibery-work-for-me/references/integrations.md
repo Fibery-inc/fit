@@ -1,12 +1,12 @@
 # Fibery integrations
 
-Checked 12 November 2026 against [fibery.com/templates](https://fibery.com/templates) and the user guide ([Integrations overview](https://the.fibery.io/@public/User_Guide/Guide/Integrations-overview-501), [Import and integrations](https://the.fibery.io/@public/User_Guide/Guide/Import-and-integrations-541)).
+Checked 12 November 2026 (AI connectors on 10 December 2026) against [fibery.com/templates](https://fibery.com/templates) and the user guide ([Integrations overview](https://the.fibery.io/@public/User_Guide/Guide/Integrations-overview-501), [Import and integrations](https://the.fibery.io/@public/User_Guide/Guide/Import-and-integrations-541)).
 
 ## Rules that apply to every integration
 
 - **Direction:** sync is one way, into Fibery. Synced fields are read-only in Fibery; you can add your own fields, relations, formulas and automations on top.
 - **The one exception:** Jira has a true two-way sync for specific fields (Pro and Enterprise).
-- **Sending data out:** possible but takes effort. Use pre-built actions (table below), the "send web request" automation action, scripts, or an automation platform.
+- **Sending data out:** through pre-built actions (table below), custom actions that an AI-built connector adds, the "send web request" automation action, scripts, or an automation platform.
 - **Frequency:** every 60, 120 or 240 minutes, daily, or manual. Some integrations also get near-instant updates through webhooks. Email syncs every 5 minutes by default.
 - **Limits:** synced entities per month depend on the plan; Free allows one synced integration. See `pricing.md`.
 - **Leaving:** "disconnect and migrate" turns synced databases into normal Fibery databases.
@@ -47,7 +47,7 @@ Imports from files: CSV and Markdown.
 |---|---|---|
 | Automation platforms: Zapier, Make, n8n, viaSocket | Connecting tools with no native integration; pushing data out | [Make](https://the.fibery.io/@public/User_Guide/Guide/Make-(Integromat)-integration-82), [n8n](https://the.fibery.io/@public/User_Guide/Guide/n8n-integration-452) |
 | Byteline | Third-party two-way sync with other apps | [Byteline](https://the.fibery.io/@public/User_Guide/Guide/Byteline-integration-426) |
-| AI connectors (beta) | Any tool with an HTTP API, including internal company APIs. Describe the integration in plain language and Fibery AI writes, tests and publishes the connector. Signs in with an API key or OAuth. Data syncs one way into Fibery; the AI can also add custom actions that write back to the tool from automations, and webhooks when the tool's API has them. Building costs AI credits; running is free for now. | [AI connectors](https://the.fibery.io/@public/User_Guide/Guide/AI-Connectors:-creating-custom-integrations-488); Michael, 12 Nov 2026 |
+| AI connectors (beta) | Any tool with an HTTP API, including internal company APIs. Describe the integration in plain language and Fibery AI writes, tests and publishes the connector; it takes a few minutes. Signs in with an API key or OAuth. Data syncs one way into Fibery; the AI can also add custom actions that write back to the tool from automations, and webhooks when the tool's API has them. Pro and Enterprise. Built by a workspace admin, in Fibery or from their own AI assistant through the MCP server. Building costs AI credits; running is free for now, up to 4 hours of compute a day per workspace. | [AI connectors](https://the.fibery.io/@public/User_Guide/Guide/AI-Connectors:-creating-custom-integrations-488); Michael, 12 Nov and 10 Dec 2026 |
 | Custom connector | Developer hosts a small service that follows the integrations API | [Developers](https://developers.fibery.com) |
 | HTTP API, GraphQL API, webhooks, history API | Reading and writing data from code | [API overview](https://the.fibery.io/@public/User_Guide/Guide/Fibery-API-overview-279) |
 | MCP server | Connecting AI assistants (Claude, ChatGPT, Gemini, Cursor and others) to the workspace. On every plan, including Free. | [MCP server](https://the.fibery.io/@public/User_Guide/Guide/Fibery-MCP-Server-401) |
@@ -55,7 +55,7 @@ Imports from files: CSV and Markdown.
 
 ## No native integration
 
-State these plainly. None is a blocker when the tool has an API: the route is an AI-built connector, an automation platform, or a custom connector.
+State these plainly. None is a blocker or a catch when the tool has an API: Fibery AI builds a connector for it in a few minutes. An automation platform or a developer-built connector are the other routes.
 
 - LinkedIn (no connector or scraper)
 - Meeting recording tools
@@ -66,6 +66,6 @@ State these plainly. None is a blocker when the tool has an API: the route is an
 ## How to answer integration questions
 
 - "Does Fibery integrate with X?" If X is in the native table, say yes and say what comes in. If the visitor needs changes in Fibery to appear in X, say sync is one way unless X is Jira.
-- If X is not native, say so, then say that any tool with an API can be connected with an AI-built connector, and that it takes some setup. Only a tool with no API at all is a dead end.
+- If X is not native, say so in a clause, then say that Fibery AI builds a connector for any tool with an API in a few minutes, on the Pro plan. Do not call it a gap or say it takes setup. Still say that data comes in one way and that writing back is done with actions in automations. AI connectors are in beta; say so when the integration is central to the visitor's decision. Only a tool with no API at all is a dead end.
 - API limits (3 requests per second per token, 7 per workspace) are in `hard-limits.md`.
 - Never describe a one-way sync as "connects with" without saying the direction.

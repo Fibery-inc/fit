@@ -1,6 +1,6 @@
 # Fibery hard limits
 
-Checked 12 November 2026 against fibery.com and the Fibery user guide. Re-check quarterly; owner: TBD.
+Checked 12 November 2026 against fibery.com and the Fibery user guide; guest access and the client portal on 10 December 2026. Re-check quarterly; owner: TBD.
 
 How to read the "Effect" column: **Blocker** means the answer is "not a fit" when the visitor requires this. **Caveat** means say it plainly and let the visitor decide. **Info** is a fact to answer with, not a limit.
 
@@ -52,13 +52,28 @@ Do not present workarounds for these as a fit.
 
 | Need | Fact | Source |
 |---|---|---|
-| Help desk or service desk portal for customers | Not offered. Fibery can track tickets internally and sync conversations from Intercom, Zendesk or email. | Michael, 12 Nov 2026 |
+| Public help desk or service desk | Not offered: nobody can register on their own and file tickets. Clients you invite can file and follow requests as guests (see "Client portal" below). Fibery can also track tickets internally and sync conversations from Intercom, Zendesk or email. | Michael, 12 Nov and 10 Dec 2026 |
 | Community forum | Not offered. Discourse topics can be synced in. | Michael, 12 Nov 2026 |
 | Team chat | Not offered. Slack messages can be synced in. | Michael, 12 Nov 2026 |
 | E-signature | Not offered. | Michael, 12 Nov 2026 |
 | Own web address or white-labelling | Not offered. The workspace cannot run on the customer's own web address or be rebranded as their product; only the logo and company name can be changed. | User guide, via the customer-requests data, 12 Nov 2026 |
-| Branded client portal | Not offered. Clients and freelancers can still log in for free: guests see only the entities shared with them (at most 10 per guest on Free, 25 on Standard, 100 on Pro, 250 on Enterprise) and cannot be invited into spaces; observers can read whole spaces but not edit. | [User roles](https://the.fibery.io/@public/User_Guide/Guide/User-Roles-494); [Permissions: use cases](https://the.fibery.io/@public/User_Guide/Guide/Permissions:-some-use-cases-and-examples-430); [Pricing](https://fibery.com/pricing) |
+| Portal under your own brand or web address, or with self-registration | Not offered. A portal for clients you invite is possible; see "Client portal" below. | Michael, 10 Dec 2026; [User roles](https://the.fibery.io/@public/User_Guide/Guide/User-Roles-494) |
 | Live database behind a website or app | Not what Fibery is designed for: it manages processes and is not built to serve site traffic. A site can write to Fibery through the API. | Michael, pre-sales chat, 2026 |
+
+## Client portal
+
+Possible since 10 December 2026 for clients you invite. It suits service companies (agencies, consultancies, software and IT services) and similar cases: partners, suppliers, freelancers. The verdict is "fits with caveats"; the caveats are the plan, the limit per guest and the "Not possible" row.
+
+| Topic | Fact | Source |
+|---|---|---|
+| How it works | You share a top-level record (a client, a project) with the client's people by email. They become guests, log in, and see that record and what is linked under it. | [Share Entity](https://the.fibery.io/@public/User_Guide/Guide/Share-Entity-233); [User roles](https://the.fibery.io/@public/User_Guide/Guide/User-Roles-494) |
+| Creating records | Guests can create linked records under what is shared with them (a request, ticket or task in their project), and edit and comment, when the share uses extended Editor or Owner access or a custom access template with the create capability. Live since 10 December 2026. | [Extended Editor and Owner can create linked entities](https://the.fibery.io/@public/User_Guide/Guide/Extended-Editor-and-Owner-can-create-linked-entities-(December-2026)-573); [User roles](https://the.fibery.io/@public/User_Guide/Guide/User-Roles-494); Michael, 10 Dec 2026 |
+| Plan | Extended access and custom access templates for guests need Pro or Enterprise. | [Share Entity](https://the.fibery.io/@public/User_Guide/Guide/Share-Entity-233); [Custom access templates](https://the.fibery.io/@public/User_Guide/Guide/Custom-Access-Templates-for-Sharing-Entities-240) |
+| Cost | Guests are free, in any number, on paid plans. Free plan: up to 10 guests. | [User roles](https://the.fibery.io/@public/User_Guide/Guide/User-Roles-494); [Pricing](https://fibery.com/pricing) |
+| Limit per guest | A guest can have access to at most 10 records on Free, 25 on Standard, 100 on Pro, 250 on Enterprise. The guide does not say whether records a guest creates count towards it; do not state either way. | [Pricing](https://fibery.com/pricing) |
+| What guests work in | Fibery's standard interface: the records shared with them, under "Shared with Me". They cannot be given whole spaces or databases. The guide does not say whether guests can open custom apps, so do not promise a portal built as a custom app. | [User roles](https://the.fibery.io/@public/User_Guide/Guide/User-Roles-494) |
+| Not possible | Registering on their own; an anonymous public portal that people work in (public links are read-only, though a public form can collect submissions); your own brand or web address. | [User roles](https://the.fibery.io/@public/User_Guide/Guide/User-Roles-494); rows above |
+| Read-only alternative | Observers are free, can read whole spaces (for example a dedicated portal space with dashboards) and comment, but cannot edit. | [Permissions: use cases](https://the.fibery.io/@public/User_Guide/Guide/Permissions:-some-use-cases-and-examples-430) |
 
 ## Smaller gaps worth admitting
 

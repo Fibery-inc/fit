@@ -1,6 +1,6 @@
 # What Fibery can and cannot do
 
-Checked 12 November 2026. Sources: the feature pages at [fibery.com/features](https://fibery.com/features) (F), [Fibery 101](https://fibery.com/101-questions-about-fibery) (101), the [pricing page](https://fibery.com/pricing) (P), the user guide (G), and the list of things customers ask for that Fibery lacks, checked against the guide (R).
+Checked 12 November 2026; guests, client portal and AI connectors on 10 December 2026. Sources: the feature pages at [fibery.com/features](https://fibery.com/features) (F), [Fibery 101](https://fibery.com/101-questions-about-fibery) (101), the [pricing page](https://fibery.com/pricing) (P), the user guide (G), and the list of things customers ask for that Fibery lacks, checked against the guide (R).
 
 ## How to use this file
 
@@ -67,7 +67,8 @@ One name to watch: the feature page called "Custom domain" is about modelling yo
 | User groups and custom access rules | Built in | Pro plan. (F, P) |
 | Each person sees only their own records | With limits | Possible through record sharing, automatic sharing with the creator or assignee, and hiding spaces from admins (Pro and Enterprise), but the set-up is involved. (R) |
 | Hiding some fields of a record from people who can see it | Not available | No field-level permissions. The workaround is a separate linked database with tighter access. (R) |
-| Free guests and read-only observers | Built in | Limits on shared items per guest are in `pricing.md`. (P) |
+| Free guests and read-only observers | Built in | Guests see only the records shared with them and can edit them. Since December 2026 they can also create linked records under a shared one (tasks in a shared project) with extended Editor or Owner access or a custom access template, on Pro and Enterprise. Limits on items per guest are in `pricing.md`. (G, P) |
+| Client portal for clients you invite | With limits | Clients log in as free guests, see the project or account shared with them and add their own requests, tasks and comments under it. Pro plan. No self-registration, no own brand or web address, a limit on items per guest. See "Client portal" in `hard-limits.md`. (G) |
 | Public links | With limits | Documents, records, reports, forms and whole spaces; links never expire. Always read-only: outside people cannot comment, vote or have accounts. (F, G, R) |
 | Public ideas portal with voting | Not available | A space or view can be published read-only and a form can collect ideas. (R) |
 | Your own web address or a white-labelled product | Not available | Only the logo and company name can be changed. (R) |
@@ -92,7 +93,7 @@ One name to watch: the feature page called "Custom domain" is about modelling yo
 | Writing help in documents | Built in | Summarise, rewrite, draft, translate. (101) |
 | Call transcription | Built in | Hours per month by plan. (P) |
 | Connecting your own AI assistant | Built in | MCP server with more than 50 tools, on every plan; Claude, ChatGPT and others. (F, P) |
-| Connectors built by AI | Built in | Beta. See `integrations.md`. |
+| Connectors built by AI | Built in | Beta. A connector for any tool with an API is built in a few minutes. Pro plan. See `integrations.md`. |
 | Custom apps | Built in | Pro plan. See `custom-apps.md`. |
 | Autonomous agents working in the background | Not available | Not released. (F) |
 | Your own model for the built-in AI | Not available | Outside agents that use your own model can connect through the MCP server. (R) |

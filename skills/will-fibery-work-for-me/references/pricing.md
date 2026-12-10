@@ -23,7 +23,7 @@ Checked 12 November 2026 against [fibery.com/pricing](https://fibery.com/pricing
 |---|---|
 | Free | 10 databases, unlimited entities, documents, formulas, automations, integrations, remote MCP server |
 | Standard | Unlimited databases, AI, charts, whiteboards, human support |
-| Pro | Custom apps, advanced permissions (user groups, custom access templates), JavaScript in automations, unlimited version history, no Fibery branding on forms, two-way Jira sync, payment by invoice |
+| Pro | Custom apps, AI-built connectors, advanced permissions (user groups, custom access templates, sharing a record with everything under it to guests), JavaScript in automations, unlimited version history, no Fibery branding on forms, two-way Jira sync, payment by invoice |
 | Enterprise | SAML SSO, SCIM, choice of data region (EU, US, UK, APAC), Fibery-to-Fibery sync, unlimited automations and syncs, customer success manager |
 
 ## Limits
@@ -53,9 +53,13 @@ Checked 12 November 2026 against [fibery.com/pricing](https://fibery.com/pricing
 | User groups or custom access rules | Pro | |
 | Two-way Jira sync | Pro | |
 | Custom apps shared with the team | Pro | |
+| A client portal where guests add their own requests or tasks | Pro | Guests are free; sharing a record with everything under it, and letting guests create there, is Pro and Enterprise |
+| A connector built by AI for a tool with no ready-made integration | Pro | Beta |
 | Forms without Fibery branding | Pro | |
 | Many read-only stakeholders or clients | Any paid plan | Observers and guests are free |
 | A team of 10 or fewer with up to 10 databases | Free | |
+
+The guest and connector rows were checked against the user guide on 10 December 2026 ([Share Entity](https://the.fibery.io/@public/User_Guide/Guide/Share-Entity-233), [AI connectors](https://the.fibery.io/@public/User_Guide/Guide/AI-Connectors:-creating-custom-integrations-488)).
 
 ## Discounts
 
