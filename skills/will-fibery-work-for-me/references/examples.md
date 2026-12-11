@@ -62,6 +62,20 @@ These are modelled on real pre-sales chats with Fibery's team. Details are chang
 
 **Reply:** Yes. Each client's people log in as free guests, see their projects and requests, and add new ones. Among software services companies on Fibery, 14% run support ticketing and 13% client project delivery. It needs the Pro plan, and each guest can see up to 100 items. Want me to build it for you: clients, projects and requests, linked together?
 
+## Built from the blocks
+
+**Visitor:** do you have sprints and burndown charts? also need to prioritise the backlog
+
+**Reply:** Yes to all three. Sprints are a database that stories and bugs link to, with a planning board and a burndown chart per sprint; 25% of Fibery customers plan sprints there. The backlog is ranked by a priority field or a scoring formula. Want me to build it: backlog, sprints and the burndown report?
+
+**Visitor:** we're a law firm. need to see how long each matter sits in each stage, not just the total time
+
+**Reply:** Yes, with one extra step. Matters are a database with a workflow of your stages. Time in each single stage is not recorded by itself: a rule stamps the date on every stage change and a formula works out the days. Want me to build it: matters, the date stamps and a report of days per stage?
+
+**Visitor:** can reports show a tree map of budget by department?
+
+**Reply:** Not as a standard report: those draw bar, line, area, scatter and pie charts and tables, so budget by department as bars or a pie works. A tree map is a custom app, built with AI on the same data, on the Pro plan.
+
 ## Short feature checks
 
 **Visitor:** do you have options for self-hosted fibery?
