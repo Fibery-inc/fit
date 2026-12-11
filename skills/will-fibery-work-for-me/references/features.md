@@ -1,6 +1,6 @@
 # What Fibery can and cannot do
 
-Checked 12 November 2026; guests, client portal and AI connectors on 10 December 2026. Sources: the feature pages at [fibery.com/features](https://fibery.com/features) (F), [Fibery 101](https://fibery.com/101-questions-about-fibery) (101), the [pricing page](https://fibery.com/pricing) (P), the user guide (G), and the list of things customers ask for that Fibery lacks, checked against the guide (R).
+Checked 12 November 2026; guests, client portal and AI connectors on 10 December 2026; records per database on 11 December 2026. Sources: the feature pages at [fibery.com/features](https://fibery.com/features) (F), [Fibery 101](https://fibery.com/101-questions-about-fibery) (101), the [pricing page](https://fibery.com/pricing) (P), the user guide (G), and the list of things customers ask for that Fibery lacks, checked against the guide (R).
 
 ## How to use this file
 
@@ -22,7 +22,7 @@ One name to watch: the feature page called "Custom domain" is about modelling yo
 
 | Capability | Status | Notes and limits |
 |---|---|---|
-| Your own databases, fields and relations, for any process | Built in | One-to-one, one-to-many, many-to-many and self-relations (task and sub-task). About 300,000 records per database works well; 1,000 databases per workspace. (F, 101, G) |
+| Your own databases, fields and relations, for any process | Built in | One-to-one, one-to-many, many-to-many and self-relations (task and sub-task). Up to 1 million records per database; 1,000 databases per workspace. (F, 101, G; record limit: Michael, 11 Dec 2026) |
 | Field types | Built in | Text, number, date, single and multi select, workflow states, people, files, location, URL, email, phone, checkbox, rich text, documents, lookup, formula. (101) |
 | Formulas across linked records | Built in | Totals, averages, progress, cycle time, revenue metrics, calculated through relations. AI can write them. These are fields on a record, not spreadsheet cells. (F, 101) |
 | Properties on a relation itself | Not available | Modelled with an extra linking database. (R, not confirmed in the guide) |

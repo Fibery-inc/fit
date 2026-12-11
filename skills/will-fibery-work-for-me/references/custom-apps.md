@@ -50,3 +50,4 @@ From the feature page and the guide:
 - When a need is "a screen or form that works a certain way", say a custom app can provide it, and that it is built with AI from a description. When the custom app is what turns the answer into a yes, say that it needs the Pro plan.
 - Keep it honest: it is a first version in minutes followed by iteration, not a finished product on the first try.
 - Do not present a custom app as the answer to a blocker or to a need that sits outside Fibery.
+- Do not call custom apps unique to Fibery. Several other tools now build a screen from a prompt; `vs/` says what each offers and where Fibery's differs.

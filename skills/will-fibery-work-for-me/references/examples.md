@@ -104,7 +104,25 @@ These are modelled on real pre-sales chats with Fibery's team. Details are chang
 
 **Reply:** Standard Fibery forms cannot show or hide questions based on earlier answers. A custom app can: a screen of your own, built with AI from a description, that writes straight into your client records. It needs the Pro plan. It cannot be shared outside the workspace, so it suits a form your team fills in, not one for clients.
 
-## Visitor compares with a direct competitor
+## Comparison questions
+
+**Visitor:** we're on clickup, it turned into a mess. is fibery any different
+
+**Reply:** Different in structure. In ClickUp everything is a task inside spaces, folders and lists. In Fibery clients, projects and tasks are separate databases with their own fields, linked to each other. ClickUp has more built in, such as time tracking and chat. Its tasks import directly. What do you run in it today?
+
+**Visitor:** airtable or fibery for a 6 person agency
+
+**Reply:** Both fit an agency of six. The difference is where the data lives. Airtable keeps it in separate bases, up to 50,000 records each on its Team plan, and links across bases go through sync. Fibery is one connected workspace, up to a million records per database, with documents beside the data. Want me to build yours: clients, projects, tasks?
+
+**Visitor:** airtable has ai interfaces and mcp now. what does fibery do that it doesn't
+
+**Reply:** On those two, little: Airtable builds custom interface elements with AI on every plan, where Fibery's custom apps need Pro. The difference is underneath. Airtable keeps data in separate bases of up to 500,000 records on its top plan; Fibery is one connected workspace, a million records per database, with documents beside the data.
+
+**Visitor:** linear has mcp too, so what's different
+
+**Reply:** Linear's server lets an assistant find, create and update issues, projects and comments. It cannot change what an issue is, because Linear's model is fixed. Fibery's server also builds the model: databases, relations, views, automations. If your team only tracks engineering work, Linear's fixed model is ready on day one.
+
+## Comparison the files do not cover
 
 **Visitor:** I'm choosing between Fibery and ClickUp for a startup that works with external team members. do you have something like their ai agents?
 

@@ -1,6 +1,6 @@
 # Fibery integrations
 
-Checked 12 November 2026 (AI connectors on 10 December 2026) against [fibery.com/templates](https://fibery.com/templates) and the user guide ([Integrations overview](https://the.fibery.io/@public/User_Guide/Guide/Integrations-overview-501), [Import and integrations](https://the.fibery.io/@public/User_Guide/Guide/Import-and-integrations-541)).
+Checked 12 November 2026 (AI connectors on 10 December 2026; tools without an importer on 11 December 2026) against [fibery.com/templates](https://fibery.com/templates) and the user guide ([Integrations overview](https://the.fibery.io/@public/User_Guide/Guide/Integrations-overview-501), [Import and integrations](https://the.fibery.io/@public/User_Guide/Guide/Import-and-integrations-541)).
 
 ## Rules that apply to every integration
 
@@ -41,6 +41,8 @@ Imports from files: CSV and Markdown.
 
 **Importing from direct competitors:** there are importers for Airtable, ClickUp and Notion (databases, relations and pages for Notion; tasks and data for ClickUp). Name them when the visitor uses one of these tools: "there is a direct import from Notion". Naming a tool for import or integration is fine; advising one instead of Fibery is not.
 
+There is no importer for Coda (now called Superhuman Docs), monday or YouTrack. Data from them comes in as CSV files.
+
 ## Everything else
 
 | Route | Use it for | Source |
@@ -61,6 +63,7 @@ State these plainly. None is a blocker or a catch when the tool has an API: Fibe
 - Meeting recording tools
 - Confluence
 - Microsoft Teams (only through Make)
+- YouTrack
 - Not found in the guide, so treat as not native until confirmed: Outlook Calendar, Salesforce, Discord, Google Drive, Figma, accounting tools
 
 ## How to answer integration questions

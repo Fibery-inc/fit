@@ -1,6 +1,6 @@
 # Fibery hard limits
 
-Checked 12 November 2026 against fibery.com and the Fibery user guide; guest access and the client portal on 10 December 2026. Re-check quarterly; owner: TBD.
+Checked 12 November 2026 against fibery.com and the Fibery user guide; guest access and the client portal on 10 December 2026; records per database on 11 December 2026. Re-check quarterly; owner: TBD.
 
 How to read the "Effect" column: **Blocker** means the answer is "not a fit" when the visitor requires this. **Caveat** means say it plainly and let the visitor decide. **Info** is a fact to answer with, not a limit.
 
@@ -40,8 +40,8 @@ How to read the "Effect" column: **Blocker** means the answer is "not a fit" whe
 
 | Topic | Fact | Effect | Source |
 |---|---|---|---|
-| Records per database | Works well up to about 300,000 entities in one database; 300,000–500,000 is the comfortable ceiling. Beyond that performance is not guaranteed. | Blocker for millions of records per database | [Databases](https://the.fibery.io/@public/User_Guide/Guide/Databases-7) |
-| Fields per database | Many fields (around 100) make a database slow. Changing a formula on a large database triggers a long recalculation. | Caveat | Same |
+| Records per database | One database holds up to 1 million entities. | Blocker above 1 million records per database | Michael, 11 Dec 2026. The user guide page [Databases](https://the.fibery.io/@public/User_Guide/Guide/Databases-7) still says 300,000; the newer figure stands. |
+| Fields per database | Many fields (around 100) make a database slow. Changing a formula on a large database triggers a long recalculation. | Caveat | [Databases](https://the.fibery.io/@public/User_Guide/Guide/Databases-7) |
 | Databases per workspace | 1,000, counting deleted ones, on every plan. | Caveat | [Spaces](https://the.fibery.io/@public/User_Guide/Guide/Spaces-18) |
 | Team size | No limit on the number of users; some customers run several thousand users in one workspace. Free plan: up to 10 users. Enterprise plan: at least 25 paid seats. | Info | Michael, 12 Nov 2026; [Pricing](https://fibery.com/pricing) |
 | API rate limits | 3 requests per second per token and 7 requests per second for the whole workspace; above that the API answers 429 "Too Many Requests". Each user can hold 3 API tokens. Fibery says these limits may change. | Caveat for heavy API use | [API authentication](https://developers.fibery.com/guides/getting-started/authentication) |
