@@ -76,6 +76,14 @@ These are modelled on real pre-sales chats with Fibery's team. Details are chang
 
 **Reply:** Not as a standard report: those draw bar, line, area, scatter and pie charts and tables, so budget by department as bars or a pie works. A tree map is a custom app, built with AI on the same data, on the Pro plan.
 
+**Visitor:** repair shop, 9 mechanics. can it hand each new job to whoever has the right certificate and the fewest open jobs?
+
+**Reply:** Yes. Jobs, mechanics and certificates are linked databases, and a rule with a short script gives each new job to the mechanic who has the right certificate and the fewest open jobs. Scripts in rules need the Pro plan. Want me to build it: jobs, mechanics, certificates and the assignment rule?
+
+**Visitor:** tutoring centre, 30 tutors and about 200 students. we want the weekly timetable generated automatically, no clashes
+
+**Reply:** Partly. Tutors, students and lessons are linked databases with a weekly calendar, and a scripted rule, on Pro, flags clashes; 20% of education customers on Fibery run courses and students there. Generating the whole timetable is different: Fibery has no solver that works out the best plan. A timetabling tool does that part.
+
 ## Short feature checks
 
 **Visitor:** do you have options for self-hosted fibery?

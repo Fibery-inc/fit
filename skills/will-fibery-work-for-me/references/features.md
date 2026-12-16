@@ -1,6 +1,6 @@
 # What Fibery can and cannot do
 
-Checked 12 November 2026; guests, client portal and AI connectors on 10 December 2026; records per database, charts and sprints on 11 December 2026. Sources: the feature pages at [fibery.com/features](https://fibery.com/features) (F), [Fibery 101](https://fibery.com/101-questions-about-fibery) (101), the [pricing page](https://fibery.com/pricing) (P), the user guide (G), and the list of things customers ask for that Fibery lacks, checked against the guide (R).
+Checked 12 November 2026; guests, client portal and AI connectors on 10 December 2026; records per database, charts and sprints on 11 December 2026; automatic planning on 16 December 2026. Sources: the feature pages at [fibery.com/features](https://fibery.com/features) (F), [Fibery 101](https://fibery.com/101-questions-about-fibery) (101), the [pricing page](https://fibery.com/pricing) (P), the user guide (G), and the list of things customers ask for that Fibery lacks, checked against the guide (R).
 
 ## How to use this file
 
@@ -31,11 +31,12 @@ Fibery has no fixed list of objects, metrics, charts or rules, so no table can h
 | A score or a metric | A formula, also across linked records | RICE or WSJF, probability times impact, percent done, weighted forecast |
 | A chart or a report | A report over one or more databases, with the chart types in "Views and planning", also cumulative over time | Burndown, burn-up, velocity, cycle time, cumulative flow, pipeline by stage, spend per supplier, workload per person |
 | Something that happens by itself | A rule on an event or a schedule | Create the next sprint, move unfinished work on, remind before a renewal date, raise priority as a due date nears |
+| A choice made by a rule you can state | A script in an automation, or logic inside a custom app, both on the Pro plan. It follows the rule; it is not a solver | Give a job to whoever has the fewest open ones, offer the slot next to a lesson in the same car, warn when two bookings clash |
 | A screen or a chart the standard ones do not offer | A custom app, on the Pro plan (`custom-apps.md`) | Timer, barcode scanner, a calendar laid out your way, a tree map |
 
 Read on Fibery's own pages on 11 December 2026: sprints for one team or several, release planning, backlog prioritisation, and velocity, burn-up, burndown, cycle time and cumulative flow reports ([software development](https://fibery.com/software-development), [guide](https://the.fibery.io/@public/User_Guide/Guide/How-to-Use-Fibery-for-Software-Development-245), 101); RICE and custom scoring formulas ([feedback management](https://fibery.com/feedback-management-tool)); sprint planning ready in the [Software Development](https://fibery.com/templates/software-development) template, with velocity, and in the [Scrum for Teams](https://fibery.io/templates/scrum-for-teams) template, with burndown charts.
 
-What building does not change: a row marked "With limits" or "Not available" below, a hard limit in `hard-limits.md`, and anything that needs more than the workspace, such as a public sign-up or a background service.
+What building does not change: a row marked "With limits" or "Not available" below, a hard limit in `hard-limits.md`, and anything that needs more than the workspace, such as a public sign-up or a background service. A best plan worked out by the system is one of the "Not available" rows: see "Automation".
 
 ## Data model
 
@@ -102,6 +103,7 @@ What building does not change: a row marked "With limits" or "Not available" bel
 | AI steps | Built in | Summarise, classify, extract, translate inside a rule; uses AI credits. (101) |
 | Reminders and due-date notifications | Via automation | Scheduled rules send them. No built-in reminder or snooze. (R) |
 | Approval steps | Via automation | States, buttons and validation rules. No built-in approval object. (R) |
+| Working out the best timetable, route or workload by itself | Not available | There is no solver or auto-scheduler. A rule you can state runs as a script in an automation or as logic in a custom app, both on Pro: it applies the rule and does not search for the best plan. (Not found in the guide or on the feature pages, 16 December 2026) |
 
 ## AI
 
